@@ -1,0 +1,160 @@
+/* Fonte googlefonts */
+h1, h2, h3 {
+    font-family: "Roboto Condensed", sans-serif;
+}
+/* Cores principais */
+body {
+    background-color:  #F0FDF4;
+    color: #1F2937;
+}
+/* Headers */
+header {
+    padding: 10px;
+    text-align: center;
+    background-color: #D1FAE5;
+
+;
+}
+/* Barra de navegação */
+.navbar {
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   background-color:#16A34A ;
+  
+}
+.navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+.navbar a:hover {
+color:#BBF7D0;;
+text-decoration: underline;
+}
+button {
+    background-color: #BBF7D0;
+    border-color: #2F2F35;
+}
+ /* Home section */
+
+ .sec {
+     text-align: center; 
+ }
+.sec ul {
+    list-style-position: inside;
+}
+
+/* Articles */
+
+article {
+    background-color: #D1FAE5;
+    border: 1px solid #BBF7D0;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+article img {
+    width: 60%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+article h1, h2, h3 {
+    text-align: center;
+}
+/* Sobre mim */
+
+.sobre {
+    background-color: #D1FAE5;
+    border: 1px solid #BBF7D0;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.sobre img {
+    width: 40%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.sobre h1 {
+    text-align: center;
+}
+
+
+/*Segurança */
+
+.seguranca button {
+    background-color: #16A34A;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+#senha {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    font-weight: bold;
+    font-family: monospace;
+}
+ /* Contato */
+
+.contato {
+    background-color: #D1FAE5;
+    border: 1px solid #BBF7D0;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.contato textarea  {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+/* Dark mode */
+
+body.darkMode {
+    background-color:black;
+    color:#EDEDED;
+}
+.darkMode button {
+    background-color: #4A4A52;
+    border-color: #2F2F35;
+}
+
+body.darkMode header{
+    background-color:#111214;
+}
+
+body.darkMode .navbar {
+background-color: #1A1A1D;
+}
+
+body.darkMode .navbar a:hover{
+ color:#4A4A52;
+ text-decoration:underline;
+}
+body.darkMode article { 
+    background-color: #1A1A1D;
+    border: 1px solid #2F2F35;}
+
+
+body.darkMode #senha {
+    background-color: #2A2A2E;
+    border: 1px solid #2F2F35;   
+}
+body.darkMode .contato {
+    background-color: #1A1A1D;
+    border: 1px solid #2F2F35;
+}

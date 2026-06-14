@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersegurança</title>
+    <!-- Fonte googlefonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+       <!-- CSS/JavaScript -->
+     <link rel="stylesheet" href="css/style.css">
+     <!-- <script src="js/script.js"></script> -->
+
+</head>
+<body>
+<header>
+    <h1> Contato </h1>
+<p> Caso tenha alguma duvida, sugestão ou apenas queira entrar em contato comigo, por favor,
+    preencher o formulário abaixo.
+</p>
+</header>
+
+  <nav class="navbar">
+    <div>
+        <a href="index.html">Home</a>
+        <a href="content.html">Autenticação</a>
+        <a href="content2.html">Fraude e Golpes</a>
+        <a href="contato.html">Contato</a>
+        <a href="segurança.html">Segurança</a>
+        <a href="sobre.html">Sobre mim</a>  
+</div>
+<div>
+    <button  onclick="aumentarFonte()"><img 
+src="assets/text_increase.svg" 
+alt="increase"></button>
+ <button onclick="diminuirFonte()"><img 
+src="assets/text_decrease.svg" 
+alt="decrease"></button><button class="botao" 
+ onclick="modoEscuro()"><img 
+      src="assets/dark_mode.svg" 
+      alt="escuro"></button>
+</div>
+</nav>
+<section class="contato">
+    
+<form id="contato">
+   <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome"><br><br>
+
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="mensagem">Mensagem:</label><br>
+    <textarea id="mensagem" name="mensagem"></textarea><br><br>
+
+    <button type="submit">Enviar</button>
+    </form>
+</section>
+<!-- Js roda apenas aqui  -->
+<script src="js/script.js"></script>
+</body>
+</html>
